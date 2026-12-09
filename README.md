@@ -101,16 +101,6 @@ Website thương mại điện tử hỗ trợ mua sắm, quản lý sản phẩ
 A project exploring distributed database concepts and implementation.
 
 🔗 [Source Code](https://github.com/DucHo1706/CSDLPTDOANTH)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DucHo1706&show_icons=true&theme=default&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DucHo1706&layout=compact&theme=default&hide_border=true" />
-</p>
-
 ---
 
 ## 📫 Contact
